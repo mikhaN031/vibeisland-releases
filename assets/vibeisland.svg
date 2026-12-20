@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="VibeIsland для Windows">
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#10121f"/><stop offset="1" stop-color="#252347"/></linearGradient>
+<radialGradient id="a"><stop stop-color="#f6afbf"/><stop offset=".42" stop-color="#ad7cda"/><stop offset="1" stop-color="#6956da" stop-opacity="0"/></radialGradient>
+<linearGradient id="b" x2=".8" y2="1"><stop stop-color="#8aeaff"/><stop offset=".5" stop-color="#7775fc"/><stop offset="1" stop-color="#ffb5d3"/></linearGradient>
+<linearGradient id="c" x2="1" y2=".1"><stop stop-color="#ffc0cb"/><stop offset="1" stop-color="#cabfff"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="320" rx="30"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<ellipse cx="876" cy="210" rx="405" ry="335" fill="url(#a)"/>
+<path d="M470 375 Q670 10 880 145 T1280 -150" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 380 Q670 22 880 150 T1280 -132" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 385 Q670 34 880 155 T1280 -114" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 390 Q670 46 880 160 T1280 -96" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 395 Q670 58 880 165 T1280 -78" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 400 Q670 70 880 170 T1280 -60" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 405 Q670 82 880 175 T1280 -42" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 410 Q670 94 880 180 T1280 -24" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 415 Q670 106 880 185 T1280 -6" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 420 Q670 118 880 190 T1280 12" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 425 Q670 130 880 195 T1280 30" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 430 Q670 142 880 200 T1280 48" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 435 Q670 154 880 205 T1280 66" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 440 Q670 166 880 210 T1280 84" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 445 Q670 178 880 215 T1280 102" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 450 Q670 190 880 220 T1280 120" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 455 Q670 202 880 225 T1280 138" fill="none" stroke="#fff" stroke-opacity=".16"/><path d="M470 460 Q670 214 880 230 T1280 156" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<g fill="#fff">
+<text x="66" y="185" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="96" letter-spacing="-5">VibeIsland</text>
+<text x="76" y="238" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="5" fill="#cdc9ed">ДЛЯ WINDOWS</text>
+</g>
+<rect x="653" y="114" width="422" height="112" rx="56" fill="#27143f" opacity=".22"/>
+<rect x="653" y="104" width="422" height="112" rx="56" fill="#0c0b16" stroke="#ffffff" stroke-opacity=".44" stroke-width="2"/>
+<rect x="675" y="126" width="68" height="68" rx="20" fill="url(#b)"/>
+<path d="M701 171v-23l21-5v23m-21-12 21-5" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g fill="white"><ellipse cx="696" cy="172" rx="7" ry="5"/><ellipse cx="717" cy="167" rx="7" ry="5"/></g>
+<g fill="url(#c)"><rect x="773" y="155" width="4" height="10" rx="2"/><rect x="781" y="151" width="4" height="18" rx="2"/><rect x="789" y="144" width="4" height="32" rx="2"/><rect x="797" y="149.5" width="4" height="21" rx="2"/><rect x="805" y="154" width="4" height="12" rx="2"/><rect x="813" y="146" width="4" height="28" rx="2"/><rect x="821" y="136" width="4" height="48" rx="2"/><rect x="829" y="129" width="4" height="62" rx="2"/><rect x="837" y="138.5" width="4" height="43" rx="2"/><rect x="845" y="148" width="4" height="24" rx="2"/><rect x="853" y="152" width="4" height="16" rx="2"/><rect x="861" y="145" width="4" height="30" rx="2"/><rect x="869" y="140.5" width="4" height="39" rx="2"/><rect x="877" y="148.5" width="4" height="23" rx="2"/><rect x="885" y="154" width="4" height="12" rx="2"/><rect x="893" y="150" width="4" height="20" rx="2"/><rect x="901" y="142" width="4" height="36" rx="2"/><rect x="909" y="134.5" width="4" height="51" rx="2"/><rect x="917" y="144" width="4" height="32" rx="2"/><rect x="925" y="152" width="4" height="16" rx="2"/><rect x="933" y="155" width="4" height="10" rx="2"/></g>
+<circle cx="1019" cy="160" r="30" fill="url(#b)"/>
+<path d="M998 168 Q1004 138 1020 160 T1040 151" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g></svg>
