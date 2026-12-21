@@ -6,100 +6,109 @@
 </p>
 
 <p align="center">
-  <b>Живой островок вверху экрана и Dock внизу — для Windows 11.</b><br>
-  Музыка, звук, таймеры и уведомления всегда на виду и никогда не мешают.
+  <b>A living island at the top of your screen and a Dock at the bottom — for Windows 11.</b><br>
+  Music, sound, timers and notifications always in sight, never in the way.
 </p>
 
 <p align="center">
-  <a href="https://github.com/mikhaN031/vibeisland-releases/releases/latest"><img src="assets/download.svg" width="296" alt="Скачать для Windows"></a>
+  <a href="https://github.com/mikhaN031/vibeisland-releases/releases/latest"><img src="assets/download-en.svg" width="296" alt="Download for Windows"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mikhaN031/vibeisland-releases/releases/latest"><img src="https://img.shields.io/github/v/release/mikhaN031/vibeisland-releases?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=0a84ff" alt="Последняя версия"></a>
+  <a href="https://github.com/mikhaN031/vibeisland-releases/releases/latest"><img src="https://img.shields.io/github/v/release/mikhaN031/vibeisland-releases?label=version&color=0a84ff" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-11-0a84ff" alt="Windows 11">
 </p>
 
 <p align="center">
-  <a href="https://github.com/mikhaN031/vibeisland-releases/releases">История версий</a> ·
-  <a href="https://github.com/mikhaN031/vibeisland-releases/issues/new">Сообщить об ошибке</a>
+  <b>English</b> · <a href="README.ru.md">Русский</a><br>
+  <a href="https://github.com/mikhaN031/vibeisland-releases/releases">Release history</a> ·
+  <a href="https://github.com/mikhaN031/vibeisland-releases/issues/new">Report a bug</a>
 </p>
 
 <p align="center">
-  <img src="assets/hero.png" alt="Раскрытый островок с плеером, погодой и быстрыми действиями; внизу экрана — Vibe Dock">
+  <img src="assets/hero.png" alt="The expanded island with the player, weather and quick actions; Vibe Dock at the bottom of the screen">
 </p>
 
-## Что это
+> **Language.** The app and its voice assistant speak Russian for now — the screenshots below show the Russian interface. An English version is on the way.
 
-VibeIsland — маленький островок у верхнего края экрана. В покое он показывает время или играющий трек. Наведите курсор — и он раскроется в панель с плеером, громкостью, яркостью и быстрыми действиями. Уберите курсор — свернётся обратно.
+## What it is
 
-Внизу экрана его дополняет Vibe Dock: закреплённые программы, открытые окна, часы и системный трей в одной аккуратной панели.
+VibeIsland is a small island at the top edge of your screen. At rest it shows the time or the track that's playing. Hover over it and it opens into a panel with the player, volume, brightness and quick actions. Move the pointer away and it folds back.
 
-## Три раздела — и всё под рукой
+At the bottom of the screen, Vibe Dock completes it: pinned apps, open windows, the clock and the system tray in one tidy bar.
+
+## Three sections, everything within reach
 
 <p align="center">
-  <img src="assets/sections.png" alt="Три раздела панели: Главная, Управление, Инструменты">
+  <img src="assets/sections.png" alt="The three panel sections: Home, Controls, Tools">
 </p>
 
-- **Главная.** Плеер с обложкой и перемоткой, погода, загрузка системы, громкость и яркость, снимок экрана, тёмная тема и блокировка в одно касание.
-- **Управление.** Выбор наушников и микрофона, громкость каждой программы отдельно, процессор, память, сеть и заряд устройств.
-- **Инструменты.** История буфера обмена, таймер и секундомер, поиск и запуск программ.
+- **Home.** The player with cover art and seeking, weather, system load, volume and brightness, plus one-tap screenshot, dark mode and lock.
+- **Controls.** Pick your headphones and microphone, set the volume of each app separately, keep an eye on CPU, memory, network and device batteries.
+- **Tools.** Clipboard history, a timer and a stopwatch, app search and launch.
 
-Колесо мыши над свёрнутым островком меняет громкость. <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Пробел</kbd> раскрывает островок с клавиатуры.
+Scroll over the folded island to change the volume. <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd> opens it from the keyboard.
 
-## Музыка, которую видно
+## Live Activities
+
+Things that run and finish on their own stay on the island: a browser download, a copy in File Explorer, a call (which app has the microphone or camera, and for how long), your next calendar meeting. Click one to jump to its source. A long assistant command shows as a thin ring around the assistant's circle.
+
+## Music you can see
 
 <p align="center">
-  <img src="assets/viz.png" alt="Пять стилей визуализации музыки: Liquid, Bars, Mirror, Dots, Line">
+  <img src="assets/viz.png" alt="Five music visualizer styles: Liquid, Bars, Mirror, Dots, Line">
 </p>
 
-Островок слушает звук, который идёт в колонки, и рисует его в такт: плавной волной, столбиками, зеркалом, точками или тонкой линией. Цвет берётся с обложки, из акцента или задаётся вручную. Микрофон для этого не используется.
+The island listens to what's going to your speakers and draws it to the beat: a smooth wave, bars, a mirror, dots or a thin line. The color comes from the cover art, your accent, or a color you pick. The microphone is not used for this.
 
-## Оформление под себя
+It also knows what's playing. YouTube, Shorts, TikTok, Reels, Twitch and other services are recognized even in a browser tab and shown with their logo. Cover art appears only for music.
+
+## Make it yours
 
 <p align="center">
-  <img src="assets/looks.png" alt="Материалы островка: Классика, Liquid Glass, Матовое стекло, Аврора, Градиент">
+  <img src="assets/looks.png" alt="Island materials: Classic, Liquid Glass, Frosted Glass, Aurora, Gradient">
 </p>
 
-В окне «Оформление» больше двадцати материалов — стекло, металл, аврора, винил — и три формы: остров, Pro и чёлка. Материал можно настроить до мелочей и сохранить как свой пресет. Dock повторяет стиль островка сам.
+The Appearance window offers more than twenty materials — glass, metal, aurora, vinyl — and three shapes: the island, the notch, and the Capsule, a small oval next to the assistant's circle that opens into the full island under the pointer. Tune any material down to the details and save it as your own preset. The Dock follows the island's style on its own.
 
 ## Vibe Dock
 
 <p align="center">
-  <img src="assets/dock.png" alt="Vibe Dock: кнопка «Пуск», закреплённые программы, системный трей и часы">
+  <img src="assets/dock.png" alt="Vibe Dock: Start button, pinned apps, system tray and clock">
 </p>
 
-Закрепите любимые программы, переключайтесь между окнами, держите рядом часы и трей. Dock прячется, когда не нужен, и умеет заменить стандартную панель задач — или работать вместе с ней. Не нужен совсем — выключается одним переключателем, островок останется.
+Pin your favorite apps, switch between windows, keep the clock and tray close. The magnifier next to Start — or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> — finds apps and open windows by name. The Dock hides when you don't need it and can replace the standard taskbar or work alongside it. Don't want it at all? Turn it off with one switch; the island stays.
 
-## Голосовой помощник
+## Vibe, the voice assistant
 
-Кружок справа от островка слушает команды: «открой Chrome», «громкость 50», «поставь таймер на 10 минут». Щёлкните по нему или нажмите <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd> — одно нажатие сразу включает запись, даже если помощник ещё отвечает.
+The circle to the right of the island is Vibe. It carries out commands on your computer rather than chatting: "open Chrome", "volume 50", "set a timer for 10 minutes". Click it or press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>A</kbd>; one press starts listening right away, even while Vibe is still answering. You can also turn on calling it by name — say "Vibe" and the command, together or after a pause. While Vibe listens for its name, an orange dot glows on its circle.
 
-Речь распознаётся прямо на вашем компьютере, примерно за полсекунды, и никуда не отправляется. Простые команды — программы, громкость, музыка, таймер — выполняются сразу и без интернета. Для сложных можно войти через ChatGPT: нужен платный тариф (Plus или Pro), ключ API не требуется.
+Speech is recognized right on your computer, in about half a second, and is never sent anywhere. Simple commands — apps, volume, music, timers — run instantly and work offline. For more complex ones you can sign in with ChatGPT: a paid plan (Plus or Pro) is required, no API key needed.
 
-Отвечает помощник голосом Windows или нейроголосом — живой речью, которая тоже создаётся на вашем компьютере: десять голосов, модель на 139 МБ скачивается одной кнопкой в настройках. Если помощник переспросил или просит подтверждения, отвечайте сразу: он слушает сам, нажимать ничего не нужно.
+Vibe answers with a Windows voice or a neural voice — natural speech, also generated on your computer. Choose a male or female voice; the model downloads with one button in the settings. If Vibe asks you to clarify or confirm, just answer: it listens on its own, no need to press anything.
 
-## Первый запуск
+## First launch
 
 <p align="center">
-  <img src="assets/welcome.png" alt="Три шага знакомства: приветствие, выбор оформления, включение Dock и автозапуска">
+  <img src="assets/welcome.png" alt="Three onboarding steps: welcome, choosing a look, turning on the Dock and autostart">
 </p>
 
-При первом запуске VibeIsland за минуту спросит главное: как выглядеть, включать ли Dock и запускаться ли вместе с Windows. Системные настройки не меняются, пока вы не нажмёте «Готово».
+On first launch VibeIsland asks the essentials in about a minute: how it should look, whether to turn on the Dock, and whether to start with Windows. No system settings change until you click "Done".
 
-## Установка
+## Installation
 
-1. Откройте [последний выпуск](https://github.com/mikhaN031/vibeisland-releases/releases/latest) и скачайте файл `VibeIsland_…_x64-setup.exe` из раздела **Assets**. Архивы **Source code** для установки не нужны.
-2. Запустите установщик. Права администратора не требуются.
-3. Если Windows покажет окно SmartScreen, нажмите **«Подробнее» → «Выполнить в любом случае»**: у установщика пока нет сертификата издателя.
+1. Open the [latest release](https://github.com/mikhaN031/vibeisland-releases/releases/latest) and download `VibeIsland_…_x64-setup.exe` from **Assets**. You don't need the **Source code** archives.
+2. Run the installer. No administrator rights required.
+3. If Windows shows a SmartScreen window, click **More info → Run anyway**: the installer doesn't have a publisher certificate yet.
 
-Обновления приходят сами: VibeIsland проверяет новые версии, проверяет их подпись и предлагает установить.
+Updates arrive on their own: VibeIsland checks for new versions, verifies their signature and offers to install them.
 
-## Обратная связь
+## Feedback
 
-Нашли ошибку или есть идея — [создайте обращение](https://github.com/mikhaN031/vibeisland-releases/issues/new). Укажите версии Windows и VibeIsland, что вы сделали и что произошло. Если дело в расположении панелей, добавьте масштаб экрана и число мониторов.
+Found a bug or have an idea? [Open an issue](https://github.com/mikhaN031/vibeisland-releases/issues/new) — in English or Russian. Include your Windows and VibeIsland versions, what you did and what happened. If it's about where the panels sit, add your display scale and the number of monitors.
 
-Обращения видны всем. Перед отправкой снимка экрана скройте уведомления, содержимое буфера обмена и другие личные данные.
+Issues are public. Before attaching a screenshot, hide notifications, clipboard contents and other personal data.
 
 ---
 
-<p align="center"><sub>Здесь публикуются установщики и обновления VibeIsland. Исходный код хранится отдельно.<br>Названия и значки сторонних программ на снимках принадлежат их владельцам.</sub></p>
+<p align="center"><sub>This repository hosts VibeIsland installers and updates. The source code is kept separately.<br>Names and icons of third-party apps in the screenshots belong to their owners.</sub></p>
